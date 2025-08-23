@@ -1,0 +1,12 @@
+ Bash(claude doctor)
+  ⎿  Error: Command timed out after 2m 0.0s Error: Raw mode is not supported on the current process.stdin, which Ink uses as input stream by default.
+     Read about how to prevent this error on https://github.com/vadimdemedes/ink/#israwmodesupported
+         at handleSetRawMode (file:///C:/Users/nmill/AppData/Local/nvm/v22.17.0/node_modules/@anthropic-ai/claude-code/cli.js:807:3853)
+         at file:///C:/Users/nmill/AppData/Local/nvm/v22.17.0/node_modules/@anthropic-ai/claude-code/cli.js:816:259
+         at BI (file:///C:/Users/nmill/AppData/Local/nvm/v22.17.0/node_modules/@anthropic-ai/claude-code/cli.js:332:21530)
+         at tX (file:///C:/Users/nmill/AppData/Local/nvm/v22.17.0/node_modules/@anthropic-ai/claude-code/cli.js:332:41141)
+         at file:///C:/Users/nmill/AppData/Local/nvm/v22.17.0/node_modules/@anthropic-ai/claude-code/cli.js:332:39313
+         at NF0 (file:///C:/Users/nmill/AppData/Local/nvm/v22.17.0/node_modules/@anthropic-ai/claude-code/cli.js:326:8828)
+         at Immediate.zF0 [as _onImmediate] (file:///C:/Users/nmill/AppData/Local/nvm/v22.17.0/node_modules/@anthropic-ai/claude-code/cli.js:326:9247)
+         at process.processImmediate (node:internal/timers:485:21)
+     … +50 lines (ctrl+r to see all)
