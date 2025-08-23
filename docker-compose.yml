@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  web:
+    # You can override IMAGE and TAG via environment or a .env file.
+    # Defaults to GHCR image for this repo.
+    image: ${IMAGE:-ghcr.io/nam20485/pyjumphost}:${TAG:-latest}
+    ports:
+      - "${PORT:-8080}:80"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost/index.html >/dev/null 2>&1 || exit 1"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+    # If you use a private GHCR repository, ensure you're logged in:
+    # docker login ghcr.io -u <GH_USERNAME> -p <TOKEN_WITH_READ_PACKAGES>

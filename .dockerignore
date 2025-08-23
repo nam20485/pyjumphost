@@ -1,0 +1,67 @@
+# -----------------------------------------------------------------------------
+# .dockerignore
+# Reduce build context size for the static Nginx image
+# Only the assets required at runtime should make it into the context.
+# -----------------------------------------------------------------------------
+
+# Version control
+.git
+.gitignore
+.gitattributes
+.github/
+
+# Docker/Compose local files (not needed inside the image)
+.dockerignore
+docker-compose.yml
+
+# Editors/IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Node/project build output (not used by this repo but safe to ignore)
+node_modules/
+dist/
+build/
+
+# Python caches and envs (py_pkg is pure source; we don't need caches)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.pytype/
+.tox/
+.venv/
+venv/
+
+# Env files
+.env
+.env.*
+
+# Generic caches
+.cache/
+
+# Test/Docs (not required at runtime)
+tests/
+docs/
+
+# Project-specific files not needed in the image
+CLAUDE.md
+README.md
+claude_error.txt
+pyjumphost.code-workspace
